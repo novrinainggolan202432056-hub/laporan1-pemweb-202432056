@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Laporan Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Pemrograman Web B</h1>
+  <p>Dasar HTML, Anchor, dan Multimedia</p>
+</div>
+
+<!-- ================= TEORI ================= -->
+<div class="container">
+
+  <h2 class="section-title">1. Teori</h2>
+
+  <div class="card">
+    <h3>Pertanyaan seputar tag</h3>
+
+    <p><b>Apa yang dimaksud dengan tag pada html?</b><br>
+    Tag pada HTML adalah penanda atau intruksi yang digunakan untuk memberitahukan browser bagaimana suatu konten harus ditampilkan. Tag ini ditulis di dalam tanda kurung siku, misalnya &lt;p&gt; untuk paragraf atau &lt;h1&gt; untuk judul. Jadi, tag itu bisa dibilang sebagai “perintah dasar” dalam membangun struktur halaman web.</p>
+
+    <p><b>Apa itu pembuka dan penutup tag? Apakah hal tersebut terdapat pada semua jenis tag?</b><br>
+    Tag pembuka adalah tag awal yang digunakan untuk memulai suatu elemen, sedangkan tag penutup digunakan untuk mengakhiri elemen tersebut. Contohnya &lt;p&gt; sebagai pembuka dan &lt;/p&gt; sebagai penutup. Namun, tidak semua tag memiliki penutup. Ada beberapa tag yang berdiri sendiri atau disebut self-closing tag, seperti &lt;img&gt;, &lt;br&gt;, dan &lt;hr&gt;.</p>
+  </div>
+
+  <div class="card">
+    <h3>Pertanyaan seputar element</h3>
+
+    <p><b>Apakah yang dimaksud dengan element?</b><br>
+    Element adalah keseluruhan bagian HTML yang terdiri dari tag pembuka, isi (content) dan tag penutup. Jadi, element itu bukan cuma tag saja, tapi satu kesatuan yang membentuk suatu bagian di halaman web.</p>
+
+    <p><b>Apa yang dimaksud dengan tagname, attribute dan content pada element?</b><br>
+    Tagname adalah nama dari tag yang digunakan, misalnya p, h1, atau a.<br>
+    Attribute adalah tambahan informasi pada tag yang berfungsi untuk mengatur atau memberi detail lebih lanjut, contohnya href pada tag &lt;a&gt; atau src pada &lt;img&gt;.<br>
+    Content adalah isi yang berada di antara tag pembuka dan penutup, seperti teks, gambar, atau elemen lain.</p>
+
+    <p><b>Apakah elemen dapat ditumpuk? Apa yang terjadi bila demikian?</b><br>
+    Elemen HTML bisa ditumpuk atau disebut nesting. Artinya, satu elemen bisa berada di dalam elemen lain, misalnya tag &lt;b&gt; di dalam &lt;p&gt;. Hal ini tidak masalah selama penulisannya benar dan rapi. Tapi kalau penutupnya tidak sesuai urutan, maka struktur HTML bisa jadi error dan tampilan di browser juga bisa berantakan.</p>
+  </div>
+
+  <div class="card">
+    <h3>Pertanyaan seputar anchor</h3>
+
+    <p><b>Apa yang dimaksud dengan anchor?</b><br>
+    Anchor adalah tag HTML yang digunakan untuk membuat hyperlink atau link. Biasanya menggunakan tag &lt;a&gt; yang berfungsi untuk menghubungkan satu halaman ke halaman lain, baik itu dalam satu website maupun ke website lain.</p>
+
+    <p><b>Bagaimana caranya anchor dapat berfungsi, baik dari sisi pendefinisian ataupun pengaplikasiannya?</b><br>
+    Agar anchor bisa berfungsi, kita harus menggunakan atribut href yang berisi tujuan link. Contohnya &lt;a href="https://google.com"&gt;Klik di sini&lt;/a&gt;. Saat teks tersebut diklik, browser akan mengarahkan ke alamat yang ditentukan. Selain itu, anchor juga bisa digunakan untuk navigasi dalam satu halaman dengan menggunakan id sebagai target.</p>
+  </div>
+
+  <div class="card">
+    <h3>Pertanyaan seputar multimedia</h3>
+
+    <p><b>Text - manipulasi konten:</b><br>
+    &lt;b&gt; untuk menebalkan teks<br>
+    &lt;i&gt; untuk membuat teks miring<br>
+    &lt;u&gt; untuk memberi garis bawah<br>
+    &lt;strong&gt; untuk penekanan penting<br>
+    &lt;em&gt; untuk penekanan dengan makna khusus</p>
+
+    <p><b>Text - struktur:</b><br>
+    &lt;h1&gt; sampai &lt;h6&gt; untuk heading atau judul<br>
+    &lt;p&gt; untuk paragraf<br>
+    &lt;br&gt; untuk pindah baris<br>
+    &lt;hr&gt; untuk garis pemisah</p>
+
+    <p><b>Image:</b><br>
+    Beberapa kemungkinan penyebabnya sebuah tag image tidak menampilkan gambar sebagaimana seharus nya antara lain path atau lokasi gambar salah, nama file tidak sesuai, file gambar tidak ada, atau koneksi internet bermasalah jika mengambil dari link online.<br>
+    Jika ada teks yang menggantikan gambar, hal tersebut terjadi karena atribut alt pada tag &lt;img&gt; aktif.</p>
+
+    <p><b>Audio:</b><br>
+    Kita bisa menggunakan tag &lt;audio&gt; dengan atribut src yang berisi link audio dari internet. Contohnya &lt;audio controls src="link-audio"&gt;&lt;/audio&gt;.</p>
+
+    <p><b>Video:</b><br>
+    Biasanya autoplay tidak berjalan karena kebijakan browser. Agar bisa berfungsi, perlu menambahkan atribut muted.</p>
+  </div>
+
+</div>
+
+<!-- ================= FORM ================= -->
+<div class="container">
+
+  <h2 class="section-title">2. Data Diri</h2>
+
+  <div class="form-box">
+
+    <form action="berhasil.html">
+      <table>
+        <tr>
+          <td>Nama</td>
+          <td><input type="text" placeholder="Masukkan nama" required></td>
+        </tr>
+        <tr>
+          <td>NIM</td>
+          <td><input type="text" maxlength="10" placeholder="Masukkan NIM" required></td>
+        </tr>
+        <tr>
+          <td>Tanggal</td>
+          <td><input type="date" required></td>
+        </tr>
+      </table>
+
+      <button type="submit">KIRIM DATA</button>
+    </form>
+
+  </div>
+
+</div>
+
+</body>
+</html>
